@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25T20:25:39.539708",
-    "source": "google_trends",
-    "signals_collected": 0,
-    "status": "partial",
-    "error": "No data"
-  },
-  {
-    "timestamp": "2026-11-25T20:25:41.888636",
-    "source": "reddit",
-    "signals_collected": 0,
-    "status": "partial",
-    "error": "Skipped or no data"
-  },
-  {
-    "timestamp": "2026-11-25T20:29:36.632557",
-    "source": "youtube",
-    "signals_collected": 196,
-    "status": "success",
-    "error": null
-  },
-  {
     "timestamp": "2026-11-26T20:03:33.828457",
     "source": "google_trends",
     "signals_collected": 0,
@@ -626,6 +605,27 @@
     "timestamp": "2026-12-25T17:37:42.241662",
     "source": "youtube",
     "signals_collected": 240,
+    "status": "success",
+    "error": null
+  },
+  {
+    "timestamp": "2026-12-26T16:50:21.280418",
+    "source": "google_trends",
+    "signals_collected": 0,
+    "status": "partial",
+    "error": "No data"
+  },
+  {
+    "timestamp": "2026-12-26T16:50:27.450905",
+    "source": "reddit",
+    "signals_collected": 0,
+    "status": "partial",
+    "error": "Skipped or no data"
+  },
+  {
+    "timestamp": "2026-12-26T16:54:05.388830",
+    "source": "youtube",
+    "signals_collected": 215,
     "status": "success",
     "error": null
   }
